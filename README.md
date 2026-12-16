@@ -16,7 +16,7 @@ Full Stack Software Engineer specializing in scalable backend systems, modern fr
 
 <br/><br/>
 
-<a href="#"><img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A1A" /></a>
+<a href="http://gufranahmed.com/"><img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0A1A" /></a>
 <a href="https://www.linkedin.com/in/gufran-ahmed21/"><img src="https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A1A" /></a>
 <a href="mailto:gufranahmed0921@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0A1A" /></a>
 <a href="https://github.com/gufran-09"><img src="https://img.shields.io/badge/GitHub-Follow-4C1D95?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A1A" /></a>
